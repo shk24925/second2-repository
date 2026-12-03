@@ -18,21 +18,40 @@
 
 
 
+<img width="941" height="260" alt="4" src="https://github.com/user-attachments/assets/d78e2f8a-cd17-455c-a068-604ac768e4e9" />
+
+오픈소스 프로젝트를 로컬 환경으로 복제했다. 
+
+---
 
 <img width="928" height="477" alt="3" src="https://github.com/user-attachments/assets/135804ab-9743-4c44-8962-262727d7f140" />
 
-<img width="941" height="260" alt="4" src="https://github.com/user-attachments/assets/d78e2f8a-cd17-455c-a068-604ac768e4e9" />
+파이썬 3.12 버전으로 timm2라는 이름으로 가상환경 생성했다.
+
+---
+
 
 <img width="950" height="506" alt="5" src="https://github.com/user-attachments/assets/a974619b-e01e-489e-aad6-5f65cd7bf359" />
 
+requirements.txt 파일에 명시된 python 패키지 라이브러리들을 설치했다.
+
+---
+
 <img width="952" height="453" alt="6" src="https://github.com/user-attachments/assets/cd457155-460c-40e9-9999-7f6735d774ef" />
+
+사전에 학습된 모델을 사용하여 이미지들을 분류하고 각각의 이미지들에 대해 확률이 높은 5가지를 출력하는 명령어다.
+
+---
 
 <img width="832" height="797" alt="7" src="https://github.com/user-attachments/assets/ea003fac-b3ba-43cf-9cdd-770db31b7500" />
 
 <img width="887" height="747" alt="8" src="https://github.com/user-attachments/assets/0db3333d-ec1d-4bcf-8408-481f51a28343" />
 
-<img width="802" height="407" alt="9" src="https://github.com/user-attachments/assets/1e126243-5199-400b-b50a-52a9e77c809c" />
+<img width="940" height="420" alt="9" src="https://github.com/user-attachments/assets/004132b0-24b6-430b-8fb5-1ba0d3e1bba7" />
 
+barometer, goldfinch, library, parachute, thunder snake 모두 정상적으로 분류됐으나 thunder snake는 뱀 종류 간의 외형적 유사성으로 인해 정확도가 낮게 나왔다.
+
+---
 
   - 결과 고찰: 자유롭게 서술
   
